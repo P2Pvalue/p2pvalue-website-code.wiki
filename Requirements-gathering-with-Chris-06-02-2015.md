@@ -1,3 +1,5 @@
+Some thoughts for the questions...
+
 - Video 
  - Specific view? Included as part of the blogpost line? Include in the latest blogposts block?
  - Supported formats: MP4, OGV, M4V
