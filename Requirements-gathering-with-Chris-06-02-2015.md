@@ -1,1 +1,5 @@
-Welcome to the p2pvalue-website-code wiki!
+- Video 
+ - Specific view? Included as part of the blogpost line? Include in the latest blogposts block?
+ - Supported formats: MP4, OGV, M4V
+ - Expected max file size (to let Nigel know for the server config)?
+ - Specific menu item? If so, need theming.
