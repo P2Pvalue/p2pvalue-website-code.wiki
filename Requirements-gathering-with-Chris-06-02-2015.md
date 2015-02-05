@@ -16,6 +16,9 @@ Some thoughts for the questions...
   - Any improvements? (e.g. if needed to add new menu item)
   - Include this in the freezing stage?
 
+- Mollom
+  - Discuss with @cataspanglish its use, during the call (third party service) + privacy policy (https://mollom.com/web-service-privacy-policy)
+
 - Deployment
   - Discuss with @cataspanglish deployment (might need to stop creating contents until the code/config in db is deployed by Nigel).
   - Arrange "freezing" period
