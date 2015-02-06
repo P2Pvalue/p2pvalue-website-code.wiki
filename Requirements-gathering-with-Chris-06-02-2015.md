@@ -20,7 +20,7 @@ Some thoughts for the questions...
   - Discuss with @cataspanglish its use, during the call (third party service) + privacy policy (https://mollom.com/web-service-privacy-policy)
 
 - Comments
-  - Re-enable in blog post, after solving spam issue. Anonymous? (e-mail)
+  - Re-enable in blog post, after solving spam issue. Pre-approval?
   - Enable in other content types?
 
 
