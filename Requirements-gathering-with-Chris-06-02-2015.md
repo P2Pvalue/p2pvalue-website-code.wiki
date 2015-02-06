@@ -14,6 +14,7 @@ Some thoughts for the questions...
 - Theming
   - Bug
   - Any improvements? (e.g. if needed to add new menu item)
+  - If comments enabled, provide proper template (e.g. user pic appears, even if disabled via config).
   - Include this in the freezing stage?
 
 - Mollom
